@@ -51,7 +51,7 @@ social-RMS/
 
 1. Open `social-RMS.sln` in Visual Studio.
 2. Restore the NuGet packages (Dapper).
-3. Set the SQL Server connection string in `social-RMS/Program.cs` to your own server and credentials.
+3. In `social-RMS`, copy `social-RMS/connectionStrings.example.config` to `social-RMS/connectionStrings.config` and put your own SQL Server server, database and credentials in it. `connectionStrings.config` is ignored by git, so the password stays on your machine.
 4. Build and run the project.
 
 ## Usage

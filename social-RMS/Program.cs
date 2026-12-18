@@ -4,6 +4,7 @@ using DevExpress.UserSkins;
 using System;
 using System.Collections.Generic;
 using System.Data.SqlClient;
+using System.Configuration;
 using System.Globalization;
 using System.Linq;
 using System.Threading;
@@ -44,7 +45,7 @@ namespace social_RMS
        //   public static SqlConnection sql_con = new SqlConnection("Data Source=hamza;Initial Catalog=dbversement_socialRMS;Integrated Security=True;MultipleActiveResultSets = True;");
 
         //loubna
-        public static SqlConnection sql_con = new SqlConnection(@"server =192.168.100.96;database = dbversement_socialRMS ; user id = Login1; password=7895123 ;MultipleActiveResultSets =True;");
+        public static SqlConnection sql_con = new SqlConnection(ConfigurationManager.ConnectionStrings["SocialRmsDb"].ConnectionString);
 
 
 
